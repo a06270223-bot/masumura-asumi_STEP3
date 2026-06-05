@@ -1,0 +1,26 @@
+body {
+    font-family: "Yu Gothic", "Helvetica", sans-serif;
+    background-color: #faf8f5;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+  }
+
+  main, section, header, footer, aside, nav {
+    padding: 20px;
+  }
+
+  .header{
+    background-color:green;
+    color:white;
+    text-align:center;
+    height:150px;
+  }
+
+  nav ul{
+    color:white;
+    list-style:none;
+    margin-top:0px;
+
+  }
