@@ -11,16 +11,154 @@ body {
     padding: 20px;
   }
 
-  .header{
+  
+
+  header{
     background-color:green;
     color:white;
     text-align:center;
-    height:150px;
+    height:200px;
   }
-
-  nav ul{
-    color:white;
-    list-style:none;
-    margin-top:0px;
-
+  nav{
+  padding:10px 20px;
+  
   }
+  
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+nav li {
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+    color: #fff;
+}
+
+nav a:hover {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+header h1{
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+header p{
+  padding-top:0;
+}
+
+main{
+  padding:20px 40px;
+  text-align: center;
+  height:1600px;
+}
+
+.section-title{
+  display: block;
+  width: fit-content;
+  margin: 0 auto 50px;
+  font-size: 24px;
+  color:#4CAF50;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 20px;
+}
+
+
+
+section{
+  margin-bottom: 90px;
+}
+
+/* Menu見出しは上、カード(.btn)だけを下で横並び中央寄せ */
+#section2{
+  text-align: center;
+}
+
+.btn{
+  background-color: #fff;
+  display: inline-block;
+  width:200px;
+  margin: 0 15px 30px;
+  vertical-align: top;
+  padding: 16px;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn img{
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea{
+  width:300px;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+textarea{
+  min-height: 120px;
+  resize: vertical;
+}
+
+#section3 form{
+  display: inline-block;
+  text-align: left;
+  width: 300px;
+}
+
+#section3 input[type="text"],
+#section3 input[type="email"],
+#section3 textarea,
+#section3 button{
+  width: 100%;
+}
+
+button{
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 15px;
+  width:300px;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease;
+}
+
+button:hover{
+  background-color: #43a047;
+}
+
+footer{
+  background-color: #0c5708;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
